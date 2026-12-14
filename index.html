@@ -52,7 +52,7 @@ header h1{font-size:clamp(34px,6.4vw,54px);font-weight:700;margin:16px 0 12px;le
    <h1>مدارس المسار المصري في الرياض</h1>
    <p class="lead">كل المدارس اللي بتدرّس المنهج المصري، عربي ولغات، مقسمة على مناطق الرياض. اختار منطقتك من الخريطة وابدأ.</p>
    <div class="stats">
-    <div><b>24</b><span>مدرسة مؤكدة</span></div>
+    <div><b>25</b><span>مدرسة مؤكدة</span></div>
     <div><b>12</b><span>فيها مسار لغات</span></div>
     <div><b>5</b><span>مناطق</span></div>
    </div>
@@ -62,7 +62,7 @@ header h1{font-size:clamp(34px,6.4vw,54px);font-weight:700;margin:16px 0 12px;le
     <g data-r="شمال" tabindex="0" role="button" aria-label="الشمال"><path d="M56,46 A144,144 0 0 1 244,46 L190,100 A62,62 0 0 0 110,100 Z"/><text class="k" x="150" y="50">3</text><text class="l" x="150" y="70">الشمال</text></g>
     <g data-r="شرق" tabindex="0" role="button" aria-label="الشرق"><path d="M254,56 A144,144 0 0 1 254,244 L200,190 A62,62 0 0 0 200,110 Z"/><text class="k" x="246" y="150">7</text><text class="l" x="246" y="170">الشرق</text></g>
     <g data-r="جنوب" tabindex="0" role="button" aria-label="الجنوب"><path d="M244,254 A144,144 0 0 1 56,254 L110,200 A62,62 0 0 0 190,200 Z"/><text class="k" x="150" y="250">6</text><text class="l" x="150" y="270">الجنوب</text></g>
-    <g data-r="غرب" tabindex="0" role="button" aria-label="الغرب"><path d="M46,244 A144,144 0 0 1 46,56 L100,110 A62,62 0 0 0 100,190 Z"/><text class="k" x="54" y="150">2</text><text class="l" x="54" y="170">الغرب</text></g>
+    <g data-r="غرب" tabindex="0" role="button" aria-label="الغرب"><path d="M46,244 A144,144 0 0 1 46,56 L100,110 A62,62 0 0 0 100,190 Z"/><text class="k" x="54" y="150">3</text><text class="l" x="54" y="170">الغرب</text></g>
     <g data-r="وسط" tabindex="0" role="button" aria-label="الوسط"><circle cx="150" cy="150" r="56"/><text class="k" x="150" y="148">6</text><text class="l" x="150" y="168">الوسط</text></g>
    </svg>
    <p class="hint">الشمال فوق والشرق يمين · اضغط على أي منطقة</p>
@@ -143,6 +143,8 @@ footer a{color:var(--ink)}
    <ul>
     <li>الأسماء والأحياء من دليل mdares.ai (آخر مراجعة نوفمبر 2026)، ومراجعة على أدلة تانية.</li>
     <li>تقسيم المناطق تقريبي على حسب الحي.</li>
+    <li>مدارس الحياة المضيئة العالمية اتشالت من القائمة لأنها مقفولة.</li>
+    <li>مدارس أبناء النبلاء العالمية في الشفا منهجها أمريكي، وهي غير مدرسة النبلاء العالمية – مسار مصري.</li>
     <li>اتأكد من المدرسة مباشرة من المراحل المتاحة ومواعيد التسجيل.</li>
    </ul>
   </div>
@@ -151,7 +153,7 @@ footer a{color:var(--ink)}
    <ul>
     <li><a href="https://mdares.ai/sa-ar/schools/c/riyadh/cu/egyptian-general">mdares – مصري عربي</a></li>
     <li><a href="https://mdares.ai/sa-ar/schools/c/riyadh/cu/egyptian-experimental">mdares – مصري لغات</a></li>
-    <li><a href="https://eduverse-online.com/egyptian-curriculum-in-saudi-guide/">eduverse</a> · <a href="https://dalelelmadares.com/ar/">دليل المدارس</a></li>
+    <li><a href="https://yaschools.com">ياسكولز</a> · <a href="https://eduverse-online.com/egyptian-curriculum-in-saudi-guide/">eduverse</a> · <a href="https://dalelelmadares.com/ar/">دليل المدارس</a></li>
    </ul>
    <p>آخر تحديث: 14 ديسمبر 2026</p>
   </div>
@@ -164,8 +166,8 @@ const S=[
  ["آفاق الفكر العالمية","المونسية","شرق","ع"],
  ["أجيال الحضارة العالمية","المونسية","شرق","ع"],
  ["إتقان التربية العالمية","الرمال","شرق","عل"],
- ["الرواد العالمية – إشبيلية","إشبيلية","شرق","عل"],
- ["الابتكارية العالمية","الملك فيصل","شرق","ع"],
+ ["الرواد العالمية – إشبيلية","إشبيلية","شرق","عل","بنين وبنات في أقسام منفصلة"],
+ ["المتقدمة – مجمع الابتكارية 1","الملك فيصل","شرق","ع","معروفة كمان باسم مدارس الابتكارية"],
  ["رحاب المعرفة العالمية","اليرموك","شرق","ع"],
  ["الأثير العالمية","الفيحاء","شرق","ع"],
  ["دلتا العالمية","المروج","شمال","عل"],
@@ -180,14 +182,15 @@ const S=[
  ["المشاعل العالمية","العزيزية","جنوب","عل"],
  ["رواد بلوم العالمية","العزيزية","جنوب","عل"],
  ["الهدى العالمية","العزيزية","جنوب","ع"],
- ["المنهاج العالمية","الشفاء","جنوب","عل"],
+ ["المنهاج العالمية","الشفاء / بدر","جنوب","عل","قسم بنين وقسم بنات"],
  ["النبلاء العالمية – مسار مصري","الشفاء","جنوب","ع"],
  ["كيان الفرسان العالمية","الشفاء","جنوب","ع"],
  ["أعلام الفكر الأهلية","العريجاء الغربي","غرب","ع"],
  ["الجيل الجديد العالمية","المعذر الشمالي","غرب","ل"],
+ ["أمنية العلوم – المسار المصري","أم الحمام الغربي","غرب","م","من الروضة للمتوسط، بنين وبنات"],
  ["أكاديمية الورود – مسار مصري","الورود","شمال","",,1],
- ["الحياة المضيئة العالمية","العليا أو السويدي","","","المصادر مختلفة في الحي",1],
- ["تضامن السلام العالمية","غير محدد","","",,1],
+ ["الألسن العالمية – فرع العليا","العليا","وسط","","الفرع موجود، بس مش متأكد إنه بيدرّس المسار المصري",1],
+ ["تضامن السلام العالمية","غير محدد","","","غالبًا ده الاسم القديم لمجمع التضامن",1],
  ["الشاملة – المسار المصري","غير محدد","","",,1]
 ].map(a=>({n:a[0],d:a[1],r:a[2],t:a[3],x:a[4]||"",u:!!a[5]}));
 const RO=["شمال","شرق","وسط","غرب","جنوب"],RN={"شمال":"الشمال","شرق":"الشرق","وسط":"الوسط","غرب":"الغرب","جنوب":"الجنوب","":"منطقة غير محددة"};
@@ -198,7 +201,7 @@ const pin='<svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9
 const arr='<svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>';
 const ini=n=>n.replace(/^(ال|أ|إ)/,"").trim().charAt(0);
 function card(s){
- const tr=[...s.t].map(c=>c=="ع"?'<span class="tag">مصري عربي</span>':'<span class="tag g">مصري لغات</span>').join("");
+ const tr=[...s.t].map(c=>c=="ع"?'<span class="tag">مصري عربي</span>':c=="ل"?'<span class="tag g">مصري لغات</span>':'<span class="tag">مسار مصري</span>').join("");
  const m="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent("مدارس "+s.n.replace(/ – .*/,"")+" الرياض"+(s.u?"":" "+s.d));
  return `<article class="c"><div class="top"><div class="av" style="background:${RC[s.r]}">${esc(ini(s.n))}</div><div><h3>${esc(s.n)}</h3><div class="loc">${pin}حي ${esc(s.d)}${s.r?" · "+esc(RN[s.r]):""}</div></div></div><div class="tags">${tr}${s.u?'<span class="tag u">محتاجة تأكيد</span>':""}</div>${s.x?`<div class="note">${esc(s.x)}</div>`:""}<a class="go" href="${m}" target="_blank" rel="noopener">افتح في خرائط جوجل ${arr}</a></article>`;
 }
