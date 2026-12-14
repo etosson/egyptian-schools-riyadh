@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مدارس المسار المصري في الرياض</title>
-<meta name="claude:search" content="دليل تفاعلي لمدارس المسار المصري (المنهج المصري عربي ولغات) في مدينة الرياض، مقسمة حسب المنطقة: شمال وشرق ووسط وغرب وجنوب. تقدر تفلتر بالمنطقة من خريطة مبسطة أو بنوع المسار، وتبحث بالاسم أو الحي، وترتب بالسعر. كروت فيها الحي وسعر البداية ورابط خرائط جوجل.">
+<meta name="claude:search" content="دليل تفاعلي لمدارس المسار المصري (المنهج المصري عربي ولغات) في مدينة الرياض، مقسمة حسب المنطقة: شمال وشرق ووسط وغرب وجنوب. تختار المنطقة من خريطة مبسطة أو تفلتر بنوع المسار وتبحث بالاسم أو الحي. كروت حديثة فيها الحي ونوع المسار ورابط خرائط جوجل.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14100f);--ink:light-dark(#1b1414,#f4efec);--mute:light-dark(#6b5f5c,#b5aaa6);--red:#b8232f;--redd:light-dark(#b8232f,#7e1720);--gold:#d9a21b;--card:light-dark(#faf6f4,#1f1918);--line:light-dark(#eadfdb,#352b29)}
+:root{color-scheme:light dark;--bg:light-dark(#f6f3f1,#0f0c0c);--card:light-dark(#ffffff,#1a1515);--ink:light-dark(#171212,#f5f0ee);--mute:light-dark(#76696a,#a99c9b);--line:light-dark(#ebe3e0,#2b2322);--red:#c1121f;--deep:#8f0d17;--gold:#e9b53a;--soft:light-dark(#fbeceb,#2a1517)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",Tahoma,system-ui,sans-serif;overflow-x:clip}
-.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
-h1,h2{line-height:1.15;margin:0}
-button,input,select{font:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Readex Pro","IBM Plex Sans Arabic",Tahoma,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+h1,h2,h3{line-height:1.15;margin:0}
+button,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -22,85 +22,105 @@ button,input,select{font:inherit}
 <body>
 
 <style>
-header{background:var(--redd);color:#fff;padding:28px 0 32px}
-.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center}
-@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
-header h1{font-size:clamp(32px,6vw,50px);font-weight:700}
-.lead{font-size:17px;opacity:.92;margin:12px 0 18px;max-width:34em}
-.stats{display:flex;flex-wrap:wrap;gap:22px}
-.stats b{display:block;font-size:34px;line-height:1;color:var(--gold)}
-.stats span{font-size:14px;opacity:.9}
-#map{width:100%;max-width:380px;margin-inline:auto;display:block}
-#map path,#map circle{fill:rgba(255,255,255,.12);stroke:#fff;stroke-width:2;cursor:pointer;transition:fill .15s}
-#map g:hover path,#map g:hover circle{fill:rgba(255,255,255,.25)}
-#map g.on path,#map g.on circle{fill:var(--gold)}
-#map g.on text{fill:#1b1414}
-#map text{fill:#fff;font-size:17px;font-weight:700;text-anchor:middle;pointer-events:none}
-#map text.n{font-size:14px;font-weight:400}
-.hint{text-align:center;font-size:13px;opacity:.85;margin-top:6px}
+header{position:relative;overflow:hidden;color:#fff;background:radial-gradient(120% 90% at 85% 10%,#e0303c 0%,var(--red) 38%,var(--deep) 100%);padding:34px 0 40px}
+header::after{content:"";position:absolute;inset:auto -10% -40% auto;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(233,181,58,.22),transparent 65%);pointer-events:none}
+.hero{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:center}
+@media(max-width:780px){.hero{grid-template-columns:minmax(0,1fr)}}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);font-size:14px;backdrop-filter:blur(6px)}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--gold)}
+header h1{font-size:clamp(34px,6.4vw,54px);font-weight:700;margin:16px 0 12px;letter-spacing:-.5px}
+.lead{font-size:17px;font-weight:300;opacity:.95;margin:0 0 24px;max-width:32em}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:460px}
+.stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:12px 14px;backdrop-filter:blur(6px)}
+.stats b{display:block;font-size:30px;font-weight:600;line-height:1.1}
+.stats span{font-size:13px;opacity:.88}
+#map{width:100%;max-width:400px;margin-inline:auto;display:block;filter:drop-shadow(0 18px 40px rgba(0,0,0,.25))}
+#map g{cursor:pointer;outline:none}
+#map path,#map circle{fill:rgba(255,255,255,.1);stroke:rgba(255,255,255,.55);stroke-width:1.5;transition:fill .2s,transform .2s;transform-origin:150px 150px}
+#map g:hover path,#map g:hover circle,#map g:focus-visible path,#map g:focus-visible circle{fill:rgba(255,255,255,.22)}
+#map g.on path,#map g.on circle{fill:#fff;stroke:#fff}
+#map g.on text{fill:var(--red)}
+#map text{fill:#fff;text-anchor:middle;pointer-events:none;font-family:inherit}
+#map .k{font-size:26px;font-weight:600}
+#map .l{font-size:13px}
+.hint{text-align:center;font-size:13px;opacity:.8;margin:8px 0 0}
 </style>
 <header>
  <div class="wrap hero">
   <div>
+   <span class="pill"><i></i>دليل محدّث · ديسمبر 2026</span>
    <h1>مدارس المسار المصري في الرياض</h1>
-   <p class="lead">24 مدرسة مؤكدة ومعاها 4 لسه محتاجة تأكيد، مقسمين على مناطق الرياض. اختار منطقة من الخريطة أو فلتر بنوع المسار والسعر.</p>
+   <p class="lead">كل المدارس اللي بتدرّس المنهج المصري، عربي ولغات، مقسمة على مناطق الرياض. اختار منطقتك من الخريطة وابدأ.</p>
    <div class="stats">
     <div><b>24</b><span>مدرسة مؤكدة</span></div>
     <div><b>12</b><span>فيها مسار لغات</span></div>
-    <div><b>6,000</b><span>أقل سعر بداية (ريال)</span></div>
+    <div><b>5</b><span>مناطق</span></div>
    </div>
   </div>
   <div>
-   <svg id="map" viewBox="0 0 300 300" role="group" aria-label="اختيار المنطقة">
-    <g data-r="شمال" tabindex="0" role="button"><path d="M51,51 A140,140 0 0 1 249,51 L191,109 A58,58 0 0 0 109,109 Z"/><text x="150" y="62">الشمال</text><text class="n" x="150" y="82">3 مدارس</text></g>
-    <g data-r="شرق" tabindex="0" role="button"><path d="M249,51 A140,140 0 0 1 249,249 L191,191 A58,58 0 0 0 191,109 Z"/><text x="242" y="146">الشرق</text><text class="n" x="242" y="166">7 مدارس</text></g>
-    <g data-r="جنوب" tabindex="0" role="button"><path d="M249,249 A140,140 0 0 1 51,249 L109,191 A58,58 0 0 0 191,191 Z"/><text x="150" y="232">الجنوب</text><text class="n" x="150" y="252">6 مدارس</text></g>
-    <g data-r="غرب" tabindex="0" role="button"><path d="M51,249 A140,140 0 0 1 51,51 L109,109 A58,58 0 0 0 109,191 Z"/><text x="58" y="146">الغرب</text><text class="n" x="58" y="166">مدرستين</text></g>
-    <g data-r="وسط" tabindex="0" role="button"><circle cx="150" cy="150" r="54"/><text x="150" y="146">الوسط</text><text class="n" x="150" y="166">6 مدارس</text></g>
+   <svg id="map" viewBox="0 0 300 300" role="group" aria-label="اختيار المنطقة من الخريطة">
+    <g data-r="شمال" tabindex="0" role="button" aria-label="الشمال"><path d="M56,46 A144,144 0 0 1 244,46 L190,100 A62,62 0 0 0 110,100 Z"/><text class="k" x="150" y="50">3</text><text class="l" x="150" y="70">الشمال</text></g>
+    <g data-r="شرق" tabindex="0" role="button" aria-label="الشرق"><path d="M254,56 A144,144 0 0 1 254,244 L200,190 A62,62 0 0 0 200,110 Z"/><text class="k" x="246" y="150">7</text><text class="l" x="246" y="170">الشرق</text></g>
+    <g data-r="جنوب" tabindex="0" role="button" aria-label="الجنوب"><path d="M244,254 A144,144 0 0 1 56,254 L110,200 A62,62 0 0 0 190,200 Z"/><text class="k" x="150" y="250">6</text><text class="l" x="150" y="270">الجنوب</text></g>
+    <g data-r="غرب" tabindex="0" role="button" aria-label="الغرب"><path d="M46,244 A144,144 0 0 1 46,56 L100,110 A62,62 0 0 0 100,190 Z"/><text class="k" x="54" y="150">2</text><text class="l" x="54" y="170">الغرب</text></g>
+    <g data-r="وسط" tabindex="0" role="button" aria-label="الوسط"><circle cx="150" cy="150" r="56"/><text class="k" x="150" y="148">6</text><text class="l" x="150" y="168">الوسط</text></g>
    </svg>
-   <p class="hint">الشمال فوق والشرق يمين، زي الخريطة</p>
+   <p class="hint">الشمال فوق والشرق يمين · اضغط على أي منطقة</p>
   </div>
  </div>
 </header>
 
 <style>
-.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 0}
-.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chips button{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-.chips button.on{background:var(--red);border-color:var(--red);color:#fff}
-#q{flex:1 1 200px;min-height:44px;font-size:16px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
-#sort{min-height:44px;font-size:16px;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.bar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 18px}
+.seg{display:flex;gap:4px;padding:4px;border-radius:14px;background:var(--card);border:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.seg::-webkit-scrollbar{display:none}
+.seg button{flex:none;min-height:40px;padding:0 14px;border:0;border-radius:10px;background:transparent;cursor:pointer;font-size:15px;color:var(--mute);transition:background .15s,color .15s}
+.seg button.on{background:var(--red);color:#fff;font-weight:500}
+.search{flex:1 1 220px;position:relative}
+.search svg{position:absolute;inset-inline-start:14px;top:50%;translate:0 -50%;width:18px;height:18px;stroke:var(--mute);fill:none;stroke-width:2}
+#q{width:100%;min-height:48px;font-size:16px;padding:0 44px 0 14px;border-radius:14px;border:1px solid var(--line);background:var(--card)}
+#q:focus{border-color:var(--red);outline:none;box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 18%,transparent)}
+@media(max-width:600px){.bar{position:static}.ctl{padding:10px 12px}.seg{width:100%}}
 </style>
 <div class="bar">
- <div class="wrap ctl">
-  <div class="chips" id="regions">
-   <button data-r="all" class="on">كل المناطق</button><button data-r="شمال">الشمال</button><button data-r="شرق">الشرق</button><button data-r="وسط">الوسط</button><button data-r="غرب">الغرب</button><button data-r="جنوب">الجنوب</button>
+ <div class="ctl" style="max-width:1240px;margin:0 auto">
+  <div class="seg" id="regions" role="tablist" aria-label="المنطقة">
+   <button data-r="all" class="on">الكل</button><button data-r="شمال">الشمال</button><button data-r="شرق">الشرق</button><button data-r="وسط">الوسط</button><button data-r="غرب">الغرب</button><button data-r="جنوب">الجنوب</button>
   </div>
-  <div class="chips" id="tracks">
+  <div class="seg" id="tracks" aria-label="المسار">
    <button data-t="all" class="on">كل المسارات</button><button data-t="ع">عربي</button><button data-t="ل">لغات</button>
   </div>
-  <input id="q" type="search" placeholder="ابحث باسم المدرسة أو الحي" aria-label="بحث">
-  <select id="sort" aria-label="الترتيب"><option value="region">ترتيب بالمنطقة</option><option value="fee">الأرخص الأول</option><option value="feed">الأغلى الأول</option><option value="name">بالاسم</option></select>
+  <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="ابحث باسم المدرسة أو الحي" aria-label="بحث"></label>
  </div>
 </div>
 
 <style>
-main{padding:22px 0 40px}
-#count{color:var(--mute);margin:0 0 14px}
-#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:12px}
-.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
-.c h3{margin:0;font-size:18px;line-height:1.3}
-.meta{color:var(--mute);font-size:15px}
+main{padding:26px 0 48px}
+#count{color:var(--mute);margin:0 0 6px;font-size:15px}
+.grp{margin-top:26px}
+.grp h2{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:600;margin-bottom:14px}
+.grp h2 i{width:10px;height:10px;border-radius:50%}
+.grp h2 small{font-size:14px;font-weight:400;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.c{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 18px 14px;display:flex;flex-direction:column;gap:12px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.c:hover{transform:translateY(-3px);box-shadow:0 14px 34px -14px rgba(80,10,15,.28);border-color:color-mix(in srgb,var(--red) 30%,var(--line))}
+.top{display:flex;gap:12px;align-items:flex-start}
+.av{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-weight:600;font-size:19px;color:#fff}
+.c h3{font-size:17px;font-weight:600;line-height:1.35}
+.loc{display:flex;align-items:center;gap:6px;color:var(--mute);font-size:14px;margin-top:3px}
+.loc svg{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:2}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
-.tag{font-size:13px;padding:2px 10px;border-radius:12px;background:light-dark(#f1e6e2,#2c2321)}
-.tag.u{background:var(--gold);color:#1b1414}
-.fee{font-size:22px;font-weight:700}
-.fee small{font-size:14px;font-weight:400;color:var(--mute)}
-.c a{margin-top:auto;color:var(--red);font-weight:600;text-decoration:none;min-height:44px;display:flex;align-items:center}
-:root[data-theme=dark] .c a{color:#ff8a8f}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .c a{color:#ff8a8f}}
-.empty{color:var(--mute);padding:30px 0}
+.tag{font-size:13px;padding:4px 11px;border-radius:999px;background:var(--soft);color:light-dark(#8f0d17,#ff9aa2);font-weight:500}
+.tag.g{background:light-dark(#fdf3dc,#33290f);color:light-dark(#7a5a08,#f0c766)}
+.tag.u{background:transparent;border:1px dashed var(--mute);color:var(--mute)}
+.note{font-size:13px;color:var(--mute)}
+.go{margin-top:auto;display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:0 14px;border-radius:12px;background:var(--bg);color:var(--ink);text-decoration:none;font-size:14px;font-weight:500;transition:background .15s,color .15s}
+.go:hover{background:var(--red);color:#fff}
+.go svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
+.empty{color:var(--mute);padding:40px 0;text-align:center}
+.uhead{margin-top:40px;padding:18px 20px;border-radius:18px;border:1px dashed var(--line);color:var(--mute);font-size:15px}
+.uhead b{color:var(--ink);display:block;font-size:18px;margin-bottom:4px;font-weight:600}
 </style>
 <main class="wrap">
  <p id="count"></p>
@@ -108,75 +128,89 @@ main{padding:22px 0 40px}
 </main>
 
 <style>
-footer{background:var(--card);border-top:1px solid var(--line);padding:26px 0 36px;font-size:15px;color:var(--mute)}
-footer h2{font-size:20px;color:var(--ink);margin-bottom:8px}
-footer ul{margin:8px 0;padding-inline-start:20px}
-footer a{color:inherit}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;color:var(--mute)}
+.fg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}
+@media(max-width:700px){.fg{grid-template-columns:minmax(0,1fr)}}
+footer h2{font-size:17px;color:var(--ink);margin-bottom:8px;font-weight:600}
+footer ul{margin:0;padding-inline-start:18px}
+footer li{margin-bottom:4px}
+footer a{color:var(--ink)}
 </style>
 <footer>
- <div class="wrap">
-  <h2>قبل ما تعتمد على البيانات</h2>
-  <ul>
-   <li>الأسماء والأحياء والأسعار من دليل mdares.ai (آخر مراجعة نوفمبر 2026)، ومراجعة على أدلة تانية.</li>
-   <li>السعر هو "تبدأ من" بالريال، وبيتغير كل سنة حسب المرحلة. كلم المدرسة قبل التسجيل.</li>
-   <li>تقسيم المناطق تقريبي على حسب الحي.</li>
-   <li>المدارس المكتوب عليها "محتاجة تأكيد" جاية من مصادر أقدم أو المصادر بتختلف في عنوانها.</li>
-  </ul>
-  <p>المصادر: <a href="https://mdares.ai/sa-ar/schools/c/riyadh/cu/egyptian-general">mdares – مصري عربي</a> · <a href="https://mdares.ai/sa-ar/schools/c/riyadh/cu/egyptian-experimental">mdares – مصري لغات</a> · <a href="https://eduverse-online.com/egyptian-curriculum-in-saudi-guide/">eduverse</a> · <a href="https://dalelelmadares.com/ar/">دليل المدارس</a></p>
-  <p>آخر تحديث للصفحة: 14 ديسمبر 2026</p>
+ <div class="wrap fg">
+  <div>
+   <h2>قبل ما تعتمد على البيانات</h2>
+   <ul>
+    <li>الأسماء والأحياء من دليل mdares.ai (آخر مراجعة نوفمبر 2026)، ومراجعة على أدلة تانية.</li>
+    <li>تقسيم المناطق تقريبي على حسب الحي.</li>
+    <li>اتأكد من المدرسة مباشرة من المراحل المتاحة ومواعيد التسجيل.</li>
+   </ul>
+  </div>
+  <div>
+   <h2>المصادر</h2>
+   <ul>
+    <li><a href="https://mdares.ai/sa-ar/schools/c/riyadh/cu/egyptian-general">mdares – مصري عربي</a></li>
+    <li><a href="https://mdares.ai/sa-ar/schools/c/riyadh/cu/egyptian-experimental">mdares – مصري لغات</a></li>
+    <li><a href="https://eduverse-online.com/egyptian-curriculum-in-saudi-guide/">eduverse</a> · <a href="https://dalelelmadares.com/ar/">دليل المدارس</a></li>
+   </ul>
+   <p>آخر تحديث: 14 ديسمبر 2026</p>
+  </div>
  </div>
 </footer>
 
 <script>
 {
 const S=[
- ["آفاق الفكر العالمية","المونسية","شرق","ع",8000],
- ["أجيال الحضارة العالمية","المونسية","شرق","ع",10000],
- ["إتقان التربية العالمية","الرمال","شرق","عل",8500],
- ["الرواد العالمية (إشبيلية)","إشبيلية","شرق","عل",9500],
- ["الابتكارية العالمية","الملك فيصل","شرق","ع",10345],
- ["رحاب المعرفة العالمية","اليرموك","شرق","ع",8000],
- ["الأثير العالمية","الفيحاء","شرق","ع",8000],
- ["دلتا العالمية","المروج","شمال","عل",9000],
- ["دار الصفوة العالمية","العقيق","شمال","عل",9000],
- ["الجودة الأهلية (منهج مصري)","المغرزات","شمال","عل",9000],
- ["منار الشمس العالمية – العليا","العليا","وسط","ع",7500],
- ["منار الشمس العالمية – جرير","جرير","وسط","ع",6000],
- ["الرسالة العالمية – فرع الوزارات","الوزارات","وسط","ع",7700],
- ["الألسن العالمية","المربع","وسط","عل",9000,"لغات من 8,000"],
- ["المتقدمة مجمع التضامن العالمية","عليشة","وسط","عل",7000],
- ["شموخ الأجيال العالمية","عليشة","وسط","ل",10000],
- ["المشاعل العالمية","العزيزية","جنوب","عل",8000],
- ["رواد بلوم العالمية","العزيزية","جنوب","عل",17000],
- ["الهدى العالمية","العزيزية","جنوب","ع",12500],
- ["المنهاج العالمية","الشفاء","جنوب","عل",6500,"لغات من 6,000"],
- ["النبلاء العالمية – مسار مصري","الشفاء","جنوب","ع",18000],
- ["كيان الفرسان العالمية","الشفاء","جنوب","ع",null],
- ["أعلام الفكر الأهلية","العريجاء الغربي","غرب","ع",null],
- ["الجيل الجديد العالمية","المعذر الشمالي","غرب","ل",9000],
- ["أكاديمية الورود – مسار مصري","الورود","شمال","",null,"",1],
- ["الحياة المضيئة العالمية","العليا أو السويدي","","",null,"المصادر مختلفة في الحي",1],
- ["تضامن السلام العالمية","غير محدد","","",null,"",1],
- ["الشاملة – المسار المصري","غير محدد","","",null,"",1]
-].map(a=>({n:a[0],d:a[1],r:a[2],t:a[3],f:a[4],x:a[5]||"",u:!!a[6]}));
-const RO=["شمال","شرق","وسط","غرب","جنوب",""],RN={"شمال":"الشمال","شرق":"الشرق","وسط":"الوسط","غرب":"الغرب","جنوب":"الجنوب","":"منطقة غير محددة"};
+ ["آفاق الفكر العالمية","المونسية","شرق","ع"],
+ ["أجيال الحضارة العالمية","المونسية","شرق","ع"],
+ ["إتقان التربية العالمية","الرمال","شرق","عل"],
+ ["الرواد العالمية – إشبيلية","إشبيلية","شرق","عل"],
+ ["الابتكارية العالمية","الملك فيصل","شرق","ع"],
+ ["رحاب المعرفة العالمية","اليرموك","شرق","ع"],
+ ["الأثير العالمية","الفيحاء","شرق","ع"],
+ ["دلتا العالمية","المروج","شمال","عل"],
+ ["دار الصفوة العالمية","العقيق","شمال","عل"],
+ ["الجودة الأهلية – منهج مصري","المغرزات","شمال","عل"],
+ ["منار الشمس العالمية – العليا","العليا","وسط","ع"],
+ ["منار الشمس العالمية – جرير","جرير","وسط","ع"],
+ ["الرسالة العالمية – فرع الوزارات","الوزارات","وسط","ع"],
+ ["الألسن العالمية","المربع","وسط","عل"],
+ ["المتقدمة مجمع التضامن العالمية","عليشة","وسط","عل"],
+ ["شموخ الأجيال العالمية","عليشة","وسط","ل"],
+ ["المشاعل العالمية","العزيزية","جنوب","عل"],
+ ["رواد بلوم العالمية","العزيزية","جنوب","عل"],
+ ["الهدى العالمية","العزيزية","جنوب","ع"],
+ ["المنهاج العالمية","الشفاء","جنوب","عل"],
+ ["النبلاء العالمية – مسار مصري","الشفاء","جنوب","ع"],
+ ["كيان الفرسان العالمية","الشفاء","جنوب","ع"],
+ ["أعلام الفكر الأهلية","العريجاء الغربي","غرب","ع"],
+ ["الجيل الجديد العالمية","المعذر الشمالي","غرب","ل"],
+ ["أكاديمية الورود – مسار مصري","الورود","شمال","",,1],
+ ["الحياة المضيئة العالمية","العليا أو السويدي","","","المصادر مختلفة في الحي",1],
+ ["تضامن السلام العالمية","غير محدد","","",,1],
+ ["الشاملة – المسار المصري","غير محدد","","",,1]
+].map(a=>({n:a[0],d:a[1],r:a[2],t:a[3],x:a[4]||"",u:!!a[5]}));
+const RO=["شمال","شرق","وسط","غرب","جنوب"],RN={"شمال":"الشمال","شرق":"الشرق","وسط":"الوسط","غرب":"الغرب","جنوب":"الجنوب","":"منطقة غير محددة"};
+const RC={"شمال":"#2f7fd1","شرق":"#c1121f","وسط":"#7a4fd1","غرب":"#d9821c","جنوب":"#1f9a75","":"#8a7f7e"};
 let R="all",T="all";
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const fmt=n=>n.toLocaleString("en-US");
+const pin='<svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
+const arr='<svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>';
+const ini=n=>n.replace(/^(ال|أ|إ)/,"").trim().charAt(0);
+function card(s){
+ const tr=[...s.t].map(c=>c=="ع"?'<span class="tag">مصري عربي</span>':'<span class="tag g">مصري لغات</span>').join("");
+ const m="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent("مدارس "+s.n.replace(/ – .*/,"")+" الرياض"+(s.u?"":" "+s.d));
+ return `<article class="c"><div class="top"><div class="av" style="background:${RC[s.r]}">${esc(ini(s.n))}</div><div><h3>${esc(s.n)}</h3><div class="loc">${pin}حي ${esc(s.d)}${s.r?" · "+esc(RN[s.r]):""}</div></div></div><div class="tags">${tr}${s.u?'<span class="tag u">محتاجة تأكيد</span>':""}</div>${s.x?`<div class="note">${esc(s.x)}</div>`:""}<a class="go" href="${m}" target="_blank" rel="noopener">افتح في خرائط جوجل ${arr}</a></article>`;
+}
 function draw(){
- const q=$("#q").value.trim(),so=$("#sort").value;
- let L=S.filter(s=>(R=="all"||s.r==R)&&(T=="all"||s.t.includes(T))&&(!q||(s.n+s.d).includes(q)));
- const fv=s=>s.f??Infinity;
- if(so=="fee")L.sort((a,b)=>fv(a)-fv(b));
- else if(so=="feed")L.sort((a,b)=>(b.f??-1)-(a.f??-1));
- else if(so=="name")L.sort((a,b)=>a.n.localeCompare(b.n,"ar"));
- else L.sort((a,b)=>a.u-b.u||RO.indexOf(a.r)-RO.indexOf(b.r));
- const v=L.filter(s=>!s.u).length;
- $("#count").textContent=L.length?`${L.length} نتيجة`+(L.length-v?` (منها ${L.length-v} محتاجة تأكيد)`:""):"";
- $("#list").innerHTML=L.length?L.map(s=>{
-  const tr=s.t?[...s.t].map(c=>`<span class="tag">${c=="ع"?"مصري عربي":"مصري لغات"}</span>`).join(""):"";
-  const m="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent("مدارس "+s.n.replace(/ – .*| \(.*\)/,"")+" الرياض "+(s.u?"":s.d));
-  return `<article class="c"><h3>${esc(s.n)}</h3><div class="meta">حي ${esc(s.d)} · ${esc(RN[s.r])}</div><div class="tags">${tr}${s.u?'<span class="tag u">محتاجة تأكيد</span>':""}</div><div class="fee">${s.f?fmt(s.f)+" <small>ريال كسعر بداية</small>":'<small>السعر مش منشور</small>'}</div>${s.x?`<div class="meta">${esc(s.x)}</div>`:""}<a href="${m}" target="_blank" rel="noopener">افتح في خرائط جوجل ←</a></article>`}).join(""):'<p class="empty">مفيش مدارس بالفلتر ده.</p>';
+ const q=$("#q").value.trim();
+ const L=S.filter(s=>(R=="all"||s.r==R)&&(T=="all"||s.t.includes(T))&&(!q||(s.n+s.d).includes(q)));
+ const V=L.filter(s=>!s.u),U=L.filter(s=>s.u);
+ $("#count").textContent=L.length?`${V.length} مدرسة مؤكدة`+(U.length?` و${U.length} محتاجة تأكيد`:""):"";
+ let h="";
+ for(const r of RO){const g=V.filter(s=>s.r==r);if(g.length)h+=`<section class="grp"><h2><i style="background:${RC[r]}"></i>${RN[r]} <small>${g.length} ${g.length>2&&g.length<11?"مدارس":"مدرسة"}</small></h2><div class="grid">${g.map(card).join("")}</div></section>`}
+ if(U.length)h+=`<div class="uhead"><b>مدارس محتاجة تأكيد</b>جاية من مصادر أقدم أو المصادر بتختلف في عنوانها. كلّمهم قبل ما تعتمد عليهم.</div><div class="grid" style="margin-top:14px">${U.map(card).join("")}</div>`;
+ $("#list").innerHTML=h||'<p class="empty">مفيش مدارس بالفلتر ده.</p>';
  document.querySelectorAll("#regions button").forEach(b=>b.classList.toggle("on",b.dataset.r==R));
  document.querySelectorAll("#tracks button").forEach(b=>b.classList.toggle("on",b.dataset.t==T));
  document.querySelectorAll("#map g").forEach(g=>g.classList.toggle("on",g.dataset.r==R));
@@ -184,8 +218,11 @@ function draw(){
 const setR=r=>{R=(R==r&&r!="all")?"all":r;draw()};
 $("#regions").addEventListener("click",e=>{const b=e.target.closest("button");if(b)setR(b.dataset.r)});
 $("#tracks").addEventListener("click",e=>{const b=e.target.closest("button");if(b){T=b.dataset.t;draw()}});
-document.querySelectorAll("#map g").forEach(g=>{g.addEventListener("click",()=>{setR(g.dataset.r);$("#count").scrollIntoView({behavior:"smooth"})});g.addEventListener("keydown",e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();setR(g.dataset.r)}})});
-$("#q").addEventListener("input",draw);$("#sort").addEventListener("change",draw);
+document.querySelectorAll("#map g").forEach(g=>{
+ g.addEventListener("click",()=>{setR(g.dataset.r);$("main").scrollIntoView({behavior:"smooth"})});
+ g.addEventListener("keydown",e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();setR(g.dataset.r)}});
+});
+$("#q").addEventListener("input",draw);
 draw();
 }
 </script>
